@@ -1,0 +1,12 @@
+# Compiled Java files
+bin/
+*.class
+
+# VS Code settings
+.vscode/
+
+# Sensitive files
+.env
+
+# Temporary files
+*.log
